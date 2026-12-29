@@ -1,0 +1,28 @@
+Instructions for using the ADC frequency planning Excel worksheet
+
+
+Inputs
+
+Signal BW: This is the bandwidth of the wanted signals. In an interferring harmonic falls in this bandwidth, it is considered to fall in band and not be avoided.
+
+Filter BW: The filter BW is the range of frequencies, either interferring or wanted signal, entering the ADC analog input.
+
+Signal Center Frequency: This is the analog input center frequency for the signal band and filter band. It is assumed these are symmetric around the center frequency.
+
+ADC Sample Rate: The sample rate of the ADC.
+
+Note that the units for the inputs must be the same (e.g. all are MHz).
+
+
+Results
+
+The results contains the minimum frequency and maximum frequency at the ADC output for the wanted signal and harmonics 2 through 9 (HD2 – HD9). Also shown is whether the interferring signal overlaps the wanted band (indicated by a 1) or not (indicated by a 0).
+
+
+Chart
+
+The chart displays the frequency ranges for the wanted band (y-axis = 1) and harmonics HD2-9 (y = 2 to 9). This allows the user to adjust the center frequency and see the effect on the interferring frequency ranges so that the center frequency can be easily optimized.
+
+The black vertical line indicates the upper end of the Nyquist zone, which is ½ of the ADC sample rate. 
+
+The chart axes and properties can be adjusted by right clicking on the axes or object.
